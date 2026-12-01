@@ -38,7 +38,7 @@ button { cursor: pointer; }
 .brand-accent { color: var(--orange-dark); }
 .brand small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: 1.05px; text-transform: uppercase; }
 .desktop-nav { display: flex; align-items: center; gap: 36px; }
-.desktop-nav a { position: relative; padding: 10px 0; color: #43566a; text-decoration: none; font-size: 13px; font-weight: 650; }
+.desktop-nav a { position: relative; min-height: 44px; display: flex; align-items: center; padding: 0; color: #43566a; text-decoration: none; font-size: 13px; font-weight: 650; }
 .desktop-nav a:hover, .desktop-nav a[aria-current="page"] { color: var(--navy); }
 .desktop-nav a[aria-current="page"]::after { position: absolute; right: 0; bottom: 1px; left: 0; height: 2px; background: var(--orange); content: ""; }
 .mobile-nav { display: none; }
@@ -52,7 +52,7 @@ button { cursor: pointer; }
 .button-outline-light:hover { background: rgba(255,255,255,.1); }
 .button-navy { color: var(--white); background: var(--navy); }
 .button-navy:hover { background: var(--blue); }
-.eyebrow { margin: 0 0 10px; color: var(--teal); font-size: 10px; font-weight: 800; letter-spacing: 1.7px; line-height: 1.5; text-transform: uppercase; }
+.eyebrow { margin: 0 0 10px; color: #246b69; font-size: 10px; font-weight: 800; letter-spacing: 1.7px; line-height: 1.5; text-transform: uppercase; }
 .eyebrow-light { color: #f5b27e; }
 .eyebrow-line { width: 23px; height: 2px; display: inline-block; margin: 0 9px 3px 0; background: var(--orange); }
 .section { padding: 92px 0; }
@@ -97,7 +97,7 @@ button { cursor: pointer; }
 .icon-blue { color: #315a7d; background: #e9f1f7; }
 .icon-orange { color: #b85b1b; background: #fff0e4; }
 .icon-teal { color: #287c7a; background: #e6f4f1; }
-.card-number { margin: 21px 0 4px; color: #8895a1; font-size: 9px; font-weight: 750; letter-spacing: 1px; }
+.card-number { margin: 21px 0 4px; color: #596b7a; font-size: 9px; font-weight: 750; letter-spacing: 1px; }
 .service-card h3 { margin: 0; font-size: 19px; letter-spacing: -.5px; }
 .service-card > p:not(.card-number) { min-height: 49px; margin: 8px 0 14px; color: var(--muted); font-size: 12px; }
 .card-link { display: inline-flex; gap: 9px; color: var(--navy); text-decoration: none; font-size: 11px; font-weight: 750; }
@@ -258,7 +258,8 @@ input:focus, select:focus, textarea:focus { outline: 3px solid rgba(47,137,136,.
 .footer-brand > p { margin: 13px 0 0; color: #aebdca; font-size: 10px; }
 .footer-grid > div:not(.footer-brand) { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
 .footer-grid h2 { margin: 3px 0 8px; color: #f1b17f; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
-.footer-grid a:not(.brand), .footer-grid > div > span { color: #c1cbd4; text-decoration: none; font-size: 10px; }
+.footer-grid a:not(.brand) { min-height: 44px; display: inline-flex; align-items: center; color: #c1cbd4; text-decoration: none; font-size: 10px; }
+.footer-grid > div > span { color: #c1cbd4; text-decoration: none; font-size: 10px; }
 .footer-grid a:not(.brand):hover { color: var(--white); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 14px; padding-bottom: 16px; color: #91a1af; border-top: 1px solid rgba(255,255,255,.12); font-size: 9px; }
 
@@ -286,7 +287,7 @@ input:focus, select:focus, textarea:focus { outline: 3px solid rgba(47,137,136,.
   .mobile-nav summary::-webkit-details-marker { display: none; }
   .mobile-nav summary span { width: 17px; height: 2px; background: var(--navy); }
   .mobile-nav nav { position: absolute; top: 50px; right: 0; width: 190px; display: grid; padding: 8px; border: 1px solid #e3e9ed; border-radius: 7px; background: white; box-shadow: var(--shadow); }
-  .mobile-nav nav a { padding: 10px 12px; border-radius: 4px; color: #43566a; text-decoration: none; font-size: 12px; }
+  .mobile-nav nav a { min-height: 44px; display: flex; align-items: center; padding: 10px 12px; border-radius: 4px; color: #43566a; text-decoration: none; font-size: 12px; }
   .mobile-nav nav a:hover, .mobile-nav nav a[aria-current="page"] { color: var(--navy); background: #f2f6f8; }
   .hero-grid { min-height: 0; grid-template-columns: 1fr; gap: 2px; padding-top: 63px; padding-bottom: 39px; }
   .hero h1 { margin-top: 15px; font-size: clamp(42px, 11vw, 59px); letter-spacing: -2.7px; }
